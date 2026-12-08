@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="64" y2="64" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#EAF5FC" />
+      <stop offset="100%" stop-color="#C6E4F7" />
+    </linearGradient>
+    <linearGradient id="gold" x1="14" y1="10" x2="50" y2="54" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#E6C687" />
+      <stop offset="50%" stop-color="#C89F52" />
+      <stop offset="100%" stop-color="#B0843B" />
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="16" fill="url(#sky)" />
+  <rect x="3.5" y="3.5" width="57" height="57" rx="13" stroke="url(#gold)" stroke-width="1.5" opacity="0.8" />
+  <path
+    d="M35.5 14C25.28 14 17 22.28 17 32.5C17 42.72 25.28 51 35.5 51C40.7 51 45.39 48.85 48.74 45.4C41.88 46.6 35.35 41.32 35.35 34.3C35.35 28.05 40.42 22.98 46.67 22.98C47.52 22.98 48.35 23.08 49.14 23.26C45.84 17.71 41.03 14 35.5 14Z"
+    fill="url(#gold)"
+  />
+  <path
+    d="M44.5 23L46.05 26.85L50.2 27.18L47.03 29.88L48.01 33.92L44.5 31.74L40.99 33.92L41.97 29.88L38.8 27.18L42.95 26.85L44.5 23Z"
+    fill="url(#gold)"
+  />
+</svg>

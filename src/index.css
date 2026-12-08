@@ -1,0 +1,73 @@
+/* ==========================================================================
+   Global Reset & Royal Islamic Elegance Design Tokens
+   ========================================================================== */
+
+:root {
+  /* Elegant Ivory & Pearl Surfaces */
+  --ivory-50: #fffdf9;
+  --ivory-100: #faf6ec;
+  --ivory-200: #f3ecdc;
+  --ivory-300: #ebe1cb;
+
+  /* Rich Deep Navy Blue */
+  --navy-deep: #081730;
+  --navy-primary: #0f274d;
+  --navy-accent: #183766;
+
+  /* Champagne Gold */
+  --gold-light: #f4dc9e;
+  --gold-mid: #cfa552;
+  --gold-rich: #a67a26;
+  --gold-deep: #7a5312;
+
+  /* High-Contrast Ink Colors */
+  --ink-primary: var(--navy-deep);
+  --ink-secondary: var(--navy-primary);
+  --ink-accent: var(--navy-accent);
+
+  /* Typography */
+  --font-arabic: 'Amiri', 'Scheherazade New', Georgia, serif;
+  --font-display: 'Cinzel', 'Cormorant Garamond', Georgia, serif;
+  --font-serif: 'Cormorant Garamond', Georgia, serif;
+  --font-sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI',
+    sans-serif;
+
+  /* Shadows */
+  --shadow-royal: 0 24px 60px rgba(8, 23, 48, 0.14),
+    0 6px 22px rgba(166, 122, 38, 0.14);
+  --shadow-card: 0 14px 28px rgba(8, 23, 48, 0.24),
+    inset 0 1px 0 rgba(244, 220, 158, 0.25);
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  overflow-x: hidden;
+  font-family: var(--font-sans);
+  color: var(--ink-primary);
+  background-color: var(--ivory-100);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+h1,
+h2,
+h3,
+p,
+blockquote {
+  margin: 0;
+}

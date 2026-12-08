@@ -1,0 +1,793 @@
+/* ==========================================================================
+   Royal Islamic Elegance — Layout & Component Styles (Mobile-First)
+   ========================================================================== */
+
+.hafla-page {
+  position: relative;
+  min-height: 100vh;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1.25rem 0.85rem 2rem;
+  background: linear-gradient(
+    180deg,
+    var(--ivory-50) 0%,
+    var(--ivory-100) 50%,
+    var(--ivory-200) 100%
+  );
+  overflow-x: hidden;
+}
+
+/* --------------------------------------------------------------------------
+   Layered Atmospheric Background
+   -------------------------------------------------------------------------- */
+.backdrop-layer {
+  position: fixed;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+  overflow: hidden;
+}
+
+.backdrop-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center top;
+  opacity: 0.28;
+  filter: saturate(0.85) sepia(0.14) brightness(1.03);
+}
+
+.backdrop-veil {
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(
+    circle at 50% 24%,
+    rgba(255, 253, 249, 0.78) 0%,
+    rgba(250, 246, 236, 0.86) 58%,
+    rgba(243, 236, 220, 0.94) 100%
+  );
+}
+
+/* Delicate Islamic 8-point star geometric watermark */
+.geometric-lattice {
+  position: absolute;
+  inset: 0;
+  opacity: 0.16;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='80' height='80' viewBox='0 0 80 80'%3E%3Cg fill='none' stroke='%23a67a26' stroke-width='0.75'%3E%3Cpolygon points='40,6 49,31 74,40 49,49 40,74 31,49 6,40 31,31'/%3E%3Crect x='20' y='20' width='40' height='40'/%3E%3Crect x='20' y='20' width='40' height='40' transform='rotate(45 40 40)'/%3E%3C/g%3E%3C/svg%3E");
+  background-size: 88px 88px;
+}
+
+.soft-cloud-glow {
+  position: absolute;
+  left: 50%;
+  top: -120px;
+  transform: translateX(-50%);
+  width: min(900px, 130vw);
+  height: 360px;
+  background: radial-gradient(
+    ellipse at center,
+    rgba(255, 253, 249, 0.88) 0%,
+    rgba(244, 220, 158, 0.28) 45%,
+    transparent 75%
+  );
+}
+
+/* --------------------------------------------------------------------------
+   Main Royal Arch Card Shell
+   -------------------------------------------------------------------------- */
+.royal-container {
+  position: relative;
+  z-index: 1;
+  width: 100%;
+  max-width: 820px;
+  margin: 0 auto;
+}
+
+.royal-arch-shell {
+  position: relative;
+  background: rgba(255, 253, 249, 0.92);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 2px solid rgba(207, 165, 82, 0.72);
+  border-radius: 160px 160px 28px 28px;
+  padding: 0.65rem;
+  box-shadow: var(--shadow-royal);
+}
+
+.royal-inner-border {
+  position: relative;
+  border: 1.5px solid rgba(15, 39, 77, 0.22);
+  border-radius: 152px 152px 22px 22px;
+  padding: 2.75rem 1.2rem 2rem;
+  background: linear-gradient(
+    180deg,
+    rgba(255, 253, 249, 0.98) 0%,
+    rgba(250, 246, 236, 0.96) 60%,
+    rgba(243, 236, 220, 0.96) 100%
+  );
+  text-align: center;
+}
+
+/* Hanging Decorative Lanterns */
+.hanging-lantern {
+  position: absolute;
+  top: 0;
+  width: 38px;
+  height: auto;
+  z-index: 2;
+  pointer-events: none;
+  opacity: 0.92;
+  transform-origin: top center;
+  animation: lanternSway 6.5s ease-in-out infinite;
+}
+
+.lantern-left {
+  left: 14px;
+}
+
+.lantern-right {
+  right: 14px;
+  animation-delay: -3.2s;
+}
+
+.top-crescent-crest {
+  position: absolute;
+  top: -18px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: var(--navy-deep);
+  border: 1.5px solid var(--gold-mid);
+  border-radius: 999px;
+  padding: 0.25rem 0.95rem;
+  box-shadow: 0 6px 18px rgba(8, 23, 48, 0.22);
+  z-index: 3;
+}
+
+/* Ornamental Gold Divider */
+.gold-ornament-divider {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.75rem;
+  margin: 0.85rem auto;
+  max-width: 260px;
+}
+
+.divider-line {
+  flex: 1;
+  height: 1.5px;
+  background: linear-gradient(
+    90deg,
+    transparent,
+    rgba(166, 122, 38, 0.85),
+    transparent
+  );
+}
+
+.divider-diamond {
+  width: 8px;
+  height: 8px;
+  transform: rotate(45deg);
+  background: var(--gold-rich);
+  box-shadow: 0 0 0 2px rgba(244, 220, 158, 0.9);
+}
+
+/* --------------------------------------------------------------------------
+   Header Section
+   -------------------------------------------------------------------------- */
+.hafla-header {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.bismillah-wrap {
+  margin-top: 0.35rem;
+  margin-bottom: 0.5rem;
+}
+
+.bismillah-text {
+  font-family: var(--font-arabic);
+  font-size: clamp(1.6rem, 4.6vw, 2.28rem);
+  font-weight: 700;
+  line-height: 1.65;
+  color: var(--gold-deep);
+  letter-spacing: 0;
+  text-shadow: 0 1px 0 rgba(255, 255, 255, 0.9);
+}
+
+.main-heading {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  font-family: var(--font-display);
+  font-size: clamp(0.8rem, 2.3vw, 1rem);
+  font-weight: 700;
+  letter-spacing: 0.2em;
+  color: var(--navy-primary);
+  text-transform: uppercase;
+  margin-top: 0.35rem;
+}
+
+.heading-icon {
+  color: var(--gold-rich);
+  flex-shrink: 0;
+}
+
+.celebrant-name {
+  font-family: var(--font-display);
+  font-size: clamp(1.52rem, 4.6vw, 2.52rem);
+  font-weight: 800;
+  line-height: 1.22;
+  letter-spacing: 0.055em;
+  color: var(--navy-deep);
+  margin-top: 0.65rem;
+  padding: 0 0.25rem;
+}
+
+.event-title-group {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.6rem;
+  margin-top: 0.5rem;
+}
+
+.event-title {
+  font-family: var(--font-serif);
+  font-size: clamp(1.4rem, 3.9vw, 1.92rem);
+  font-weight: 700;
+  font-style: italic;
+  color: var(--gold-deep);
+  letter-spacing: 0.03em;
+}
+
+.event-date-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  padding: 0.45rem 1.15rem;
+  border-radius: 999px;
+  background: var(--navy-deep);
+  border: 1.5px solid var(--gold-mid);
+  color: var(--ivory-50);
+  font-size: 0.9rem;
+  font-weight: 600;
+  box-shadow: 0 6px 16px rgba(8, 23, 48, 0.16);
+}
+
+.pill-icon {
+  color: var(--gold-light);
+}
+
+/* Open Holy Qur'an Showcase */
+.quran-showcase {
+  margin-top: 1.45rem;
+  display: flex;
+  justify-content: center;
+  width: 100%;
+}
+
+.quran-arch-frame {
+  position: relative;
+  width: min(260px, 72vw);
+  padding: 0.55rem;
+  border-radius: 130px 130px 20px 20px;
+  background: linear-gradient(180deg, var(--ivory-50), var(--ivory-200));
+  border: 1.5px solid rgba(207, 165, 82, 0.72);
+  box-shadow: 0 14px 30px rgba(8, 23, 48, 0.14);
+  transition: transform 0.35s ease, box-shadow 0.35s ease;
+}
+
+.quran-arch-frame:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 18px 36px rgba(8, 23, 48, 0.2);
+}
+
+.quran-image {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  border-radius: 120px 120px 14px 14px;
+}
+
+/* --------------------------------------------------------------------------
+   Countdown Section
+   -------------------------------------------------------------------------- */
+.countdown-section {
+  margin-top: 1.75rem;
+}
+
+.status-banner-group {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.6rem;
+  margin-bottom: 1.4rem;
+}
+
+.days-to-go-badge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0.35rem 1rem;
+  border-radius: 999px;
+  background: var(--navy-deep);
+  border: 1.5px solid var(--gold-mid);
+  color: var(--gold-light);
+  font-family: var(--font-display);
+  font-size: 0.86rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  box-shadow: 0 4px 12px rgba(8, 23, 48, 0.16);
+}
+
+.dynamic-message-card {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.65rem;
+  max-width: 100%;
+  padding: 0.7rem 1.35rem;
+  border-radius: 999px;
+  background: linear-gradient(
+    90deg,
+    var(--ivory-200),
+    var(--ivory-50),
+    var(--ivory-200)
+  );
+  border: 1.5px solid rgba(207, 165, 82, 0.72);
+  box-shadow: 0 6px 16px rgba(8, 23, 48, 0.08);
+}
+
+.message-icon {
+  color: var(--navy-primary);
+  flex-shrink: 0;
+}
+
+.message-icon.flipped {
+  transform: scaleX(-1);
+}
+
+.dynamic-message-text {
+  font-family: var(--font-serif);
+  font-size: clamp(1.08rem, 2.9vw, 1.32rem);
+  font-weight: 700;
+  color: var(--navy-deep);
+  line-height: 1.35;
+}
+
+.countdown-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.9rem;
+  max-width: 680px;
+  margin: 0 auto;
+}
+
+.countdown-card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 0.95rem 0.75rem 0.9rem;
+  border-radius: 20px;
+  background: linear-gradient(
+    180deg,
+    #132e58 0%,
+    var(--navy-primary) 48%,
+    var(--navy-deep) 100%
+  );
+  border: 2px solid var(--gold-mid);
+  box-shadow: var(--shadow-card);
+  transition: transform 0.28s ease, box-shadow 0.28s ease,
+    border-color 0.28s ease;
+}
+
+.countdown-card:hover {
+  transform: translateY(-4px);
+  border-color: var(--gold-light);
+  box-shadow: 0 18px 34px rgba(8, 23, 48, 0.32),
+    0 0 0 1px rgba(244, 220, 158, 0.45);
+}
+
+/* Delicate Champagne-Gold Inner Corner Accents */
+.card-corner {
+  position: absolute;
+  width: 11px;
+  height: 11px;
+  border-color: rgba(244, 220, 158, 0.75);
+  border-style: solid;
+  pointer-events: none;
+}
+
+.card-corner-tl {
+  top: 7px;
+  left: 7px;
+  border-width: 1.5px 0 0 1.5px;
+  border-top-left-radius: 4px;
+}
+
+.card-corner-tr {
+  top: 7px;
+  right: 7px;
+  border-width: 1.5px 1.5px 0 0;
+  border-top-right-radius: 4px;
+}
+
+.card-corner-bl {
+  bottom: 7px;
+  left: 7px;
+  border-width: 0 0 1.5px 1.5px;
+  border-bottom-left-radius: 4px;
+}
+
+.card-corner-br {
+  bottom: 7px;
+  right: 7px;
+  border-width: 0 1.5px 1.5px 0;
+  border-bottom-right-radius: 4px;
+}
+
+/* Recessed Ivory Plaque for Deep Navy Bold Numerals */
+.countdown-number-box {
+  width: 100%;
+  padding: 0.65rem 0.35rem 0.55rem;
+  border-radius: 13px;
+  background: linear-gradient(180deg, var(--ivory-50) 0%, var(--ivory-200) 100%);
+  border: 1.5px solid rgba(207, 165, 82, 0.72);
+  box-shadow: inset 0 2px 6px rgba(8, 23, 48, 0.08);
+}
+
+.countdown-number {
+  display: block;
+  font-family: var(--font-display);
+  font-size: clamp(2.35rem, 7.6vw, 3.6rem);
+  font-weight: 800;
+  line-height: 1.02;
+  color: var(--navy-deep);
+  font-variant-numeric: tabular-nums;
+  letter-spacing: 0.02em;
+}
+
+.countdown-label {
+  margin-top: 0.6rem;
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.2em;
+  color: var(--gold-light);
+  text-transform: uppercase;
+}
+
+.timezone-note {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+  margin-top: 1.2rem;
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--navy-primary);
+}
+
+.timezone-icon {
+  color: var(--gold-deep);
+  flex-shrink: 0;
+}
+
+/* --------------------------------------------------------------------------
+   Celebration Screen (Replaces Countdown When Target Arrives)
+   -------------------------------------------------------------------------- */
+.celebration-section {
+  position: relative;
+  margin-top: 1.75rem;
+  padding: 0.25rem 0;
+}
+
+.celebration-sparkles {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  z-index: 2;
+}
+
+.celebration-star-particle {
+  position: absolute;
+  color: var(--gold-rich);
+  fill: var(--gold-light);
+  opacity: 0.85;
+  animation: gentleTwinkle 3.2s ease-in-out infinite;
+}
+
+.celebration-card {
+  position: relative;
+  max-width: 660px;
+  margin: 0 auto;
+  padding: 2rem 1.25rem;
+  border-radius: 24px;
+  background: linear-gradient(
+    180deg,
+    var(--ivory-50) 0%,
+    var(--ivory-100) 60%,
+    var(--ivory-200) 100%
+  );
+  border: 2px solid var(--gold-mid);
+  box-shadow: 0 18px 44px rgba(8, 23, 48, 0.16),
+    0 6px 20px rgba(166, 122, 38, 0.14);
+}
+
+.celebration-crest {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 52px;
+  height: 52px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, var(--navy-primary), var(--navy-deep));
+  border: 2px solid var(--gold-mid);
+  color: var(--gold-light);
+  margin-bottom: 0.85rem;
+  box-shadow: 0 6px 18px rgba(8, 23, 48, 0.22);
+}
+
+.celebration-alhamdulillah {
+  font-family: var(--font-display);
+  font-size: clamp(1.05rem, 3.1vw, 1.3rem);
+  font-weight: 800;
+  letter-spacing: 0.24em;
+  color: var(--navy-primary);
+}
+
+.celebration-day-here {
+  margin-top: 0.35rem;
+  font-family: var(--font-display);
+  font-size: clamp(1.12rem, 3.3vw, 1.42rem);
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  color: var(--navy-deep);
+}
+
+.celebration-mubarak {
+  margin-top: 0.45rem;
+  font-family: var(--font-display);
+  font-size: clamp(1.9rem, 6vw, 2.9rem);
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  color: var(--gold-deep);
+  text-shadow: 0 1px 0 rgba(255, 255, 255, 0.9);
+}
+
+.celebration-tribute {
+  margin-top: 0.85rem;
+  font-family: var(--font-serif);
+  font-size: clamp(1.18rem, 3.2vw, 1.45rem);
+  font-weight: 600;
+  line-height: 1.55;
+  color: var(--navy-deep);
+}
+
+.celebration-name-highlight {
+  color: var(--navy-deep);
+  font-family: var(--font-display);
+  font-weight: 800;
+  font-size: 0.94em;
+  letter-spacing: 0.04em;
+}
+
+.celebration-prayer-box {
+  margin: 1.35rem auto 0;
+  max-width: 560px;
+  padding: 1.2rem 1.3rem;
+  border-radius: 16px;
+  background: var(--navy-deep);
+  border: 1.5px solid var(--gold-mid);
+  box-shadow: 0 10px 24px rgba(8, 23, 48, 0.18);
+}
+
+.prayer-heart-icon {
+  color: var(--gold-light);
+  margin: 0 auto 0.5rem;
+  display: block;
+}
+
+.celebration-prayer-text {
+  font-family: var(--font-serif);
+  font-style: italic;
+  font-weight: 600;
+  font-size: clamp(1.06rem, 2.7vw, 1.24rem);
+  line-height: 1.65;
+  color: var(--ivory-50);
+}
+
+/* --------------------------------------------------------------------------
+   Footer Section (Mosque Illustration & Closing Blessing)
+   -------------------------------------------------------------------------- */
+.hafla-footer {
+  margin-top: 2rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.mosque-banner {
+  width: 100%;
+  max-width: 560px;
+  border-radius: 20px;
+  overflow: hidden;
+  border: 1.5px solid rgba(207, 165, 82, 0.65);
+  background: var(--ivory-50);
+  box-shadow: 0 12px 28px rgba(8, 23, 48, 0.12);
+}
+
+.mosque-image {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+  object-position: center;
+}
+
+.footer-divider {
+  margin-top: 1.25rem;
+  margin-bottom: 0.65rem;
+}
+
+.footer-blessing {
+  font-family: var(--font-serif);
+  font-style: italic;
+  font-weight: 700;
+  font-size: clamp(1.05rem, 2.7vw, 1.2rem);
+  color: var(--navy-deep);
+  line-height: 1.45;
+}
+
+.footer-meta {
+  margin-top: 0.5rem;
+  font-size: 0.82rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  color: var(--navy-primary);
+}
+
+/* --------------------------------------------------------------------------
+   Subtle Entrance & Ambient Animations
+   -------------------------------------------------------------------------- */
+@keyframes fadeUpIn {
+  from {
+    opacity: 0;
+    transform: translateY(14px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes celebrationIn {
+  from {
+    opacity: 0;
+    transform: scale(0.97) translateY(12px);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1) translateY(0);
+  }
+}
+
+@keyframes lanternSway {
+  0%,
+  100% {
+    transform: rotate(-1.6deg);
+  }
+  50% {
+    transform: rotate(1.6deg);
+  }
+}
+
+@keyframes gentleTwinkle {
+  0%,
+  100% {
+    opacity: 0.45;
+    transform: scale(0.92);
+  }
+  50% {
+    opacity: 0.95;
+    transform: scale(1.12);
+  }
+}
+
+.animate-fade-up {
+  animation: fadeUpIn 0.7s ease-out both;
+}
+
+.delay-1 {
+  animation-delay: 0.12s;
+}
+
+.delay-2 {
+  animation-delay: 0.22s;
+}
+
+.animate-celebration-in {
+  animation: celebrationIn 0.75s ease-out both;
+}
+
+/* --------------------------------------------------------------------------
+   Tablet & Desktop Breakpoints
+   -------------------------------------------------------------------------- */
+@media (min-width: 600px) {
+  .hafla-page {
+    padding: 2.25rem 1.5rem 2.75rem;
+  }
+
+  .royal-arch-shell {
+    border-radius: 220px 220px 32px 32px;
+    padding: 0.85rem;
+  }
+
+  .royal-inner-border {
+    border-radius: 210px 210px 24px 24px;
+    padding: 3.25rem 2.5rem 2.5rem;
+  }
+
+  .hanging-lantern {
+    width: 48px;
+  }
+
+  .lantern-left {
+    left: 28px;
+  }
+
+  .lantern-right {
+    right: 28px;
+  }
+
+  .countdown-grid {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 1rem;
+  }
+
+  .countdown-card {
+    padding: 1.05rem 0.75rem 1rem;
+  }
+
+  .countdown-number-box {
+    padding: 0.75rem 0.35rem 0.65rem;
+  }
+}
+
+@media (min-width: 900px) {
+  .royal-inner-border {
+    padding: 3.5rem 3.25rem 2.75rem;
+  }
+
+  .hanging-lantern {
+    width: 54px;
+  }
+
+  .lantern-left {
+    left: 42px;
+  }
+
+  .lantern-right {
+    right: 42px;
+  }
+}
+
+/* --------------------------------------------------------------------------
+   Reduced Motion Accessibility
+   -------------------------------------------------------------------------- */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
