@@ -3,7 +3,7 @@
   "private": true,
   "version": "1.0.0",
   "type": "module",
-  "description": "Live Islamic Hafla countdown website celebrating AbdurRahmaan Aminu Abayomi's completion of the Holy Qur'an.",
+  "description": "Live Islamic Hafla countdown website celebrating AbdurRahmaan Aminu Olabamidele's completion of the Holy Qur'an.",
   "scripts": {
     "dev": "vite",
     "build": "vite build",

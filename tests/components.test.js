@@ -33,7 +33,8 @@ test('App renders Header, live Countdown, and Footer before event target', async
     assert.match(html, /بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ/);
     assert.match(html, /dir="rtl"/);
     assert.match(html, /A JOURNEY OF LIGHT &amp; KNOWLEDGE/);
-    assert.match(html, /ABDURRAHMAAN AMINU ABAYOMI/);
+    assert.match(html, /ABDURRAHMAAN AMINU OLABAMIDELE/);
+    assert.doesNotMatch(html, /abayomi/i);
     assert.doesNotMatch(html, /abdulrahman/i);
     assert.match(html, /Hafla Celebration/);
     assert.match(html, /Saturday, 19th December 2026/);
@@ -65,7 +66,7 @@ test('App completely replaces Countdown with CelebrationScreen when target arriv
     assert.match(html, /HAFLA MUBARAK!/);
     assert.match(
       html,
-      /Today, we celebrate .*ABDURRAHMAAN AMINU ABAYOMI.* and this beautiful milestone\./,
+      /Today, we celebrate .*ABDURRAHMAAN AMINU OLABAMIDELE.* and this beautiful milestone\./,
     );
     assert.match(
       html,

@@ -5,7 +5,7 @@
  * time is finalized, e.g., { hour: 10, minute: 0, second: 0 } for 10:00 AM WAT.
  */
 export const EVENT_CONFIG = {
-  celebrantName: 'ABDURRAHMAAN AMINU ABAYOMI',
+  celebrantName: 'ABDURRAHMAAN AMINU OLABAMIDELE',
   arabicBismillah: 'بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ',
   mainHeading: 'A JOURNEY OF LIGHT & KNOWLEDGE',
   eventTitle: 'Hafla Celebration',

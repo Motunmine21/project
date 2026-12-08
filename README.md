@@ -1,10 +1,10 @@
 # AbdurRahmaan's Live Hafla Countdown Website
 
-A responsive, functional Islamic Hafla countdown website celebrating **ABDURRAHMAAN AMINU ABAYOMI** on completing the Holy Qur'an — built with React, Vite, CSS3, and Lucide React.
+A responsive, functional Islamic Hafla countdown website celebrating **ABDURRAHMAAN AMINU OLABAMIDELE** on completing the Holy Qur'an — built with React, Vite, CSS3, and Lucide React.
 
 ## Event Details
 
-- **Celebrant:** ABDURRAHMAAN AMINU ABAYOMI
+- **Celebrant:** ABDURRAHMAAN AMINU OLABAMIDELE
 - **Event:** Hafla Celebration
 - **Date:** Saturday, 19th December 2026
 - **Timezone:** `Africa/Lagos` (West Africa Time, UTC+1)
